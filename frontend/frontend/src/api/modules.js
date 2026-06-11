@@ -1,0 +1,18 @@
+import api from './api';
+export const getDashboard = () => api.get('/dashboard/summary/');
+export const listResumes = () => api.get('/resumes/');
+export const createResume = (data) => api.post('/resumes/', data);
+export const atsCheck = (formData) => api.post('/resumes/ats-check/', formData, { headers: {'Content-Type':'multipart/form-data'} });
+export const downloadResumeUrl = (id) => `${api.defaults.baseURL}/resumes/${id}/download/`;
+export const startInterview = (data) => api.post('/interviews/start/', data);
+export const answerInterview = (id, data) => api.post(`/interviews/${id}/answer/`, data);
+export const interviewHistory = () => api.get('/interviews/history/');
+export const codingQuestions = () => api.get('/coding/questions/');
+export const submitCoding = (data) => api.post('/coding/submissions/', data);
+export const aptitudeQuestions = () => api.get('/aptitude/questions/');
+export const submitAptitude = (data) => api.post('/aptitude/submit/', data);
+export const jobs = () => api.get('/jobs/');
+export const recommendedJobs = () => api.get('/jobs/recommended/');
+export const applyJob = (data) => api.post('/jobs/apply/', data);
+export const generateCertificate = (data) => api.post('/certificates/generate/', data);
+export const downloadCertificateUrl = (id) => `${api.defaults.baseURL}/certificates/${id}/download/`;

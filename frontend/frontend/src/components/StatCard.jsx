@@ -1,0 +1,1 @@
+export default function StatCard({title,value}){return <div className="card"><p className="text-sm font-semibold text-slate-500">{title}</p><h3 className="mt-2 text-4xl font-black text-slate-900">{value ?? 0}</h3></div>}

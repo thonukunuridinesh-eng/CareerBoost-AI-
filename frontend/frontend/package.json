@@ -1,0 +1,9 @@
+{
+  "name": "careerboost-ai-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"dev":"vite --host 0.0.0.0", "build":"vite build", "preview":"vite preview", "lint":"eslint src --ext js,jsx"},
+  "dependencies": {"@vitejs/plugin-react":"latest", "vite":"latest", "react":"latest", "react-dom":"latest", "react-router-dom":"latest", "axios":"latest", "lucide-react":"latest", "recharts":"latest"},
+  "devDependencies": {"tailwindcss":"latest", "@tailwindcss/vite":"latest", "eslint":"latest", "@eslint/js":"latest", "globals":"latest"}
+}

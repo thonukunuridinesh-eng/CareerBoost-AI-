@@ -1,0 +1,2 @@
+import { useEffect, useState } from 'react'; import PageHeader from '../components/PageHeader'; import { getProfile } from '../api/auth';
+export default function Profile(){const [p,setP]=useState({}); useEffect(()=>{getProfile().then(r=>setP(r.data))},[]); return <><PageHeader title="User Profile" subtitle="Your account information."/><div className="card"><p><b>Username:</b> {p.username}</p><p><b>Email:</b> {p.email}</p><p><b>Full Name:</b> {p.full_name}</p></div></>}
